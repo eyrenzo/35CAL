@@ -1,0 +1,586 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		3BAE44FE2E412600001BC14E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3BAE44E82E4125FE001BC14E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3BAE44EF2E4125FE001BC14E;
+			remoteInfo = "Planning Manager";
+		};
+		3BAE45082E412600001BC14E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3BAE44E82E4125FE001BC14E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3BAE44EF2E4125FE001BC14E;
+			remoteInfo = "Planning Manager";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3BAE44F02E4125FE001BC14E /* Planning Manager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Planning Manager.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3BAE44FD2E412600001BC14E /* Planning ManagerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Planning ManagerTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3BAE45072E412600001BC14E /* Planning ManagerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Planning ManagerUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		3BFA1AF72E417B1D00F9741E /* Exceptions for "Planning ManagerUITests" folder in "Planning ManagerUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"Planning-ManagerUITests-Info.plist",
+			);
+			target = 3BAE45062E412600001BC14E /* Planning ManagerUITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		3BAE44F22E4125FE001BC14E /* Planning Manager */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Planning Manager";
+			sourceTree = "<group>";
+		};
+		3BAE45002E412600001BC14E /* Planning ManagerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Planning ManagerTests";
+			sourceTree = "<group>";
+		};
+		3BAE450A2E412600001BC14E /* Planning ManagerUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3BFA1AF72E417B1D00F9741E /* Exceptions for "Planning ManagerUITests" folder in "Planning ManagerUITests" target */,
+			);
+			path = "Planning ManagerUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3BAE44ED2E4125FE001BC14E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3BAE44FA2E412600001BC14E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3BAE45042E412600001BC14E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3BAE44E72E4125FE001BC14E = {
+			isa = PBXGroup;
+			children = (
+				3BAE44F22E4125FE001BC14E /* Planning Manager */,
+				3BAE45002E412600001BC14E /* Planning ManagerTests */,
+				3BAE450A2E412600001BC14E /* Planning ManagerUITests */,
+				3BAE44F12E4125FE001BC14E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3BAE44F12E4125FE001BC14E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3BAE44F02E4125FE001BC14E /* Planning Manager.app */,
+				3BAE44FD2E412600001BC14E /* Planning ManagerTests.xctest */,
+				3BAE45072E412600001BC14E /* Planning ManagerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3BAE44EF2E4125FE001BC14E /* Planning Manager */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3BAE45112E412600001BC14E /* Build configuration list for PBXNativeTarget "Planning Manager" */;
+			buildPhases = (
+				3BAE44EC2E4125FE001BC14E /* Sources */,
+				3BAE44ED2E4125FE001BC14E /* Frameworks */,
+				3BAE44EE2E4125FE001BC14E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3BAE44F22E4125FE001BC14E /* Planning Manager */,
+			);
+			name = "Planning Manager";
+			packageProductDependencies = (
+			);
+			productName = "Planning Manager";
+			productReference = 3BAE44F02E4125FE001BC14E /* Planning Manager.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3BAE44FC2E412600001BC14E /* Planning ManagerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3BAE45142E412600001BC14E /* Build configuration list for PBXNativeTarget "Planning ManagerTests" */;
+			buildPhases = (
+				3BAE44F92E412600001BC14E /* Sources */,
+				3BAE44FA2E412600001BC14E /* Frameworks */,
+				3BAE44FB2E412600001BC14E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3BAE44FF2E412600001BC14E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3BAE45002E412600001BC14E /* Planning ManagerTests */,
+			);
+			name = "Planning ManagerTests";
+			packageProductDependencies = (
+			);
+			productName = "Planning ManagerTests";
+			productReference = 3BAE44FD2E412600001BC14E /* Planning ManagerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3BAE45062E412600001BC14E /* Planning ManagerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3BAE45172E412600001BC14E /* Build configuration list for PBXNativeTarget "Planning ManagerUITests" */;
+			buildPhases = (
+				3BAE45032E412600001BC14E /* Sources */,
+				3BAE45042E412600001BC14E /* Frameworks */,
+				3BAE45052E412600001BC14E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3BAE45092E412600001BC14E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3BAE450A2E412600001BC14E /* Planning ManagerUITests */,
+			);
+			name = "Planning ManagerUITests";
+			packageProductDependencies = (
+			);
+			productName = "Planning ManagerUITests";
+			productReference = 3BAE45072E412600001BC14E /* Planning ManagerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3BAE44E82E4125FE001BC14E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					3BAE44EF2E4125FE001BC14E = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					3BAE44FC2E412600001BC14E = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 3BAE44EF2E4125FE001BC14E;
+					};
+					3BAE45062E412600001BC14E = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 3BAE44EF2E4125FE001BC14E;
+					};
+				};
+			};
+			buildConfigurationList = 3BAE44EB2E4125FE001BC14E /* Build configuration list for PBXProject "Planning Manager" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3BAE44E72E4125FE001BC14E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3BAE44F12E4125FE001BC14E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3BAE44EF2E4125FE001BC14E /* Planning Manager */,
+				3BAE44FC2E412600001BC14E /* Planning ManagerTests */,
+				3BAE45062E412600001BC14E /* Planning ManagerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3BAE44EE2E4125FE001BC14E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3BAE44FB2E412600001BC14E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3BAE45052E412600001BC14E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3BAE44EC2E4125FE001BC14E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3BAE44F92E412600001BC14E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3BAE45032E412600001BC14E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3BAE44FF2E412600001BC14E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3BAE44EF2E4125FE001BC14E /* Planning Manager */;
+			targetProxy = 3BAE44FE2E412600001BC14E /* PBXContainerItemProxy */;
+		};
+		3BAE45092E412600001BC14E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3BAE44EF2E4125FE001BC14E /* Planning Manager */;
+			targetProxy = 3BAE45082E412600001BC14E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3BAE450F2E412600001BC14E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3BAE45102E412600001BC14E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3BAE45122E412600001BC14E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Planning Manager/Planning Manager.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KUHF86Y58C;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Planning-Manager-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Cal Manager";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "Planning Manager a besoin d'accéder à vos calendriers pour créer et gérer vos créneaux de travail.";
+				INFOPLIST_KEY_NSRemindersUsageDescription = "Planning Manager peut accéder à vos rappels pour synchroniser votre planning.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "yrrnzo.Planning-Manager";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3BAE45132E412600001BC14E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Planning Manager/Planning Manager.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KUHF86Y58C;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Planning-Manager-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Cal Manager";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "Planning Manager a besoin d'accéder à vos calendriers pour créer et gérer vos créneaux de travail.";
+				INFOPLIST_KEY_NSRemindersUsageDescription = "Planning Manager peut accéder à vos rappels pour synchroniser votre planning.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "yrrnzo.Planning-Manager";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3BAE45152E412600001BC14E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "yrrnzo.Planning-ManagerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Planning Manager.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Planning Manager";
+			};
+			name = Debug;
+		};
+		3BAE45162E412600001BC14E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "yrrnzo.Planning-ManagerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Planning Manager.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Planning Manager";
+			};
+			name = Release;
+		};
+		3BAE45182E412600001BC14E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Planning-ManagerUITests-Info.plist";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "yrrnzo.Planning-ManagerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Planning Manager";
+			};
+			name = Debug;
+		};
+		3BAE45192E412600001BC14E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Planning-ManagerUITests-Info.plist";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "yrrnzo.Planning-ManagerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Planning Manager";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3BAE44EB2E4125FE001BC14E /* Build configuration list for PBXProject "Planning Manager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3BAE450F2E412600001BC14E /* Debug */,
+				3BAE45102E412600001BC14E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3BAE45112E412600001BC14E /* Build configuration list for PBXNativeTarget "Planning Manager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3BAE45122E412600001BC14E /* Debug */,
+				3BAE45132E412600001BC14E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3BAE45142E412600001BC14E /* Build configuration list for PBXNativeTarget "Planning ManagerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3BAE45152E412600001BC14E /* Debug */,
+				3BAE45162E412600001BC14E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3BAE45172E412600001BC14E /* Build configuration list for PBXNativeTarget "Planning ManagerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3BAE45182E412600001BC14E /* Debug */,
+				3BAE45192E412600001BC14E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3BAE44E82E4125FE001BC14E /* Project object */;
+}
